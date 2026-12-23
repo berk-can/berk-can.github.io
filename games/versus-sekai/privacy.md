@@ -61,7 +61,8 @@ https://policies.google.com/privacy .
   Track", the IDFA is not available. The game plays the same either way.
 - **Players under 13:** every ad request is tagged as child-directed and limited to the G rating. Ads are not personalised,
   and no consent form or tracking prompt is shown.
-- **Players from 13 to 17:** ads are not personalised, are limited to the T rating, and no tracking prompt is shown.
+- **Players from 13 to 17:** ads are not personalised, are limited to the PG rating, and no tracking prompt is shown.
+- **Adults:** ads are limited to the PG rating too.
 
 ## Internet check
 
@@ -150,7 +151,8 @@ https://policies.google.com/privacy .
   Etmemesini İste"yi seçerseniz IDFA kullanılamaz. Oyun iki durumda da aynıdır.
 - **13 yaşından küçükler:** her reklam isteği çocuklara yönelik olarak işaretlenir ve G derecesiyle sınırlanır. Reklamlar
   kişiselleştirilmez; izin formu ve takip penceresi gösterilmez.
-- **13-17 yaş:** reklamlar kişiselleştirilmez, T derecesiyle sınırlanır ve takip penceresi gösterilmez.
+- **13-17 yaş:** reklamlar kişiselleştirilmez, PG derecesiyle sınırlanır ve takip penceresi gösterilmez.
+- **Yetişkinler:** reklamlar onlar için de PG derecesiyle sınırlanır.
 
 ## İnternet kontrolü
 
