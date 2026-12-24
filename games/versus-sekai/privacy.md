@@ -14,7 +14,8 @@ what information the game handles on Android and iOS, phones and tablets. If you
 - Your player name, photo, friends and settings stay **on your device** and on the phones of the friends you play with over
   the same Wi-Fi. I never receive them; there is no game server.
 - The game shows ads from **Google AdMob**, which may collect some device and usage data - see "Advertising" below.
-- Players under 13 get child-directed, non-personalised ads only, with no tracking.
+- Notifications are **off until you turn them on**. Google then handles their delivery - see "Notifications" below.
+- Players under 13 get child-directed, non-personalised ads only, with no tracking, and no notifications.
 
 ## Information stored on your device
 
@@ -34,8 +35,21 @@ time and saves no picture.
 
 ## Birth year
 
-The first time you start the game it asks for your birth year. It stays on your device and only decides how ads are handled.
+The first time you start the game it asks for your birth year. It stays on your device and only decides how ads are
+handled and whether notifications are offered.
 Google receives the resulting setting (child, teen or adult), never the year.
+
+## Notifications (Google Firebase Cloud Messaging)
+
+Notifications are off until you say yes in the game. Players under 13 are never asked and can't turn them on. If you turn
+them on:
+- the game shows news I send, for example that a new game has arrived, through Google's Firebase
+  Cloud Messaging. To deliver it, Google gives this copy of the game an identifier (a Firebase installation ID and a push
+  token), notes which news it follows (Turkish or English), and processes your IP address and basic device information. I
+  can't see who receives a message.
+
+You can turn notifications off at any time in Settings > Notifications. The game then deletes the identifier and the push
+token. How Firebase handles data: https://firebase.google.com/support/privacy .
 
 ## Advertising (Google AdMob)
 
@@ -74,7 +88,8 @@ internet connection reveals (your IP address).
 - No accounts, no sign-in, no cloud saves, no in-app purchases.
 - No analytics or crash reporting of my own.
 - No access to your contacts, microphone or precise location.
-- I do not sell, rent or trade personal data. The only third party that receives data is Google, through the AdMob SDK.
+- I do not sell, rent or trade personal data. The only third party that receives data is Google: through the
+  AdMob SDK and, if you turn notifications on, Firebase Cloud Messaging.
 
 ## Your rights
 
@@ -105,7 +120,9 @@ Android ve iOS telefon ve tabletlerde hangi bilgileri işlediğini açıklar. So
   arkadaşlarınızın telefonlarında kalır. Bana ulaşmaz; oyunun bir sunucusu yoktur.
 - Oyun **Google AdMob** reklamları gösterir; AdMob bazı cihaz ve kullanım verilerini toplayabilir - aşağıdaki "Reklamlar"
   bölümüne bakın.
-- 13 yaşından küçük oyunculara yalnızca çocuklara yönelik, kişiselleştirilmemiş reklamlar gösterilir; takip yapılmaz.
+- Bildirimler **siz açana kadar kapalıdır**. Açarsanız iletimlerini Google sağlar - aşağıdaki "Bildirimler" bölümüne bakın.
+- 13 yaşından küçük oyunculara yalnızca çocuklara yönelik, kişiselleştirilmemiş reklamlar gösterilir; takip yapılmaz, bildirim
+  gönderilmez.
 
 ## Cihazınızda saklanan bilgiler
 
@@ -125,8 +142,21 @@ yapılır ve görüntü kaydedilmez.
 
 ## Doğum yılı
 
-Oyunu ilk açtığınızda doğum yılınız sorulur. Cihazınızda kalır ve yalnızca reklamların nasıl gösterileceğini belirler.
+Oyunu ilk açtığınızda doğum yılınız sorulur. Cihazınızda kalır ve yalnızca reklamların nasıl gösterileceğini
+ve bildirimlerin sunulup sunulmayacağını belirler.
 Google'a yılın kendisi değil, ortaya çıkan ayar (çocuk, genç veya yetişkin) iletilir.
+
+## Bildirimler (Google Firebase Cloud Messaging)
+
+Bildirimler, oyunda evet diyene kadar kapalıdır. 13 yaşından küçük oyunculara hiç sorulmaz ve onlar bildirimleri açamaz.
+Açarsanız:
+- oyun, gönderdiğim haberleri (örneğin yeni bir oyunun geldiğini) Google'ın Firebase Cloud Messaging
+  hizmetiyle gösterir. Google bunun için oyunun bu kopyasına bir kimlik (Firebase kurulum kimliği ve bildirim anahtarı)
+  verir, hangi haberleri (Türkçe veya İngilizce) aldığını not eder, IP adresinizi ve temel cihaz bilgilerini işler. Bir
+  bildirimi kimlerin aldığını göremem.
+
+Bildirimleri istediğiniz zaman Ayarlar > Bildirimler bölümünden kapatabilirsiniz. Oyun o zaman kimliği ve bildirim
+anahtarını siler. Firebase'in verileri nasıl işlediği: https://firebase.google.com/support/privacy .
 
 ## Reklamlar (Google AdMob)
 
@@ -164,7 +194,8 @@ gösterdiği IP adresiniz dışında sizinle ilgili bir şey gönderilmez.
 - Hesap, giriş, bulut kaydı ve uygulama içi satın alma yoktur.
 - Kendime ait bir analiz veya hata raporlama sistemi kullanmam.
 - Kişilerinize, mikrofonunuza ya da kesin konumunuza erişilmez.
-- Kişisel verileri satmam, kiralamam ya da takas etmem. Veri alan tek üçüncü taraf, AdMob SDK'sı aracılığıyla Google'dır.
+- Kişisel verileri satmam, kiralamam ya da takas etmem. Veri alan tek üçüncü taraf Google'dır: AdMob SDK'sı ve
+  bildirimleri açarsanız Firebase Cloud Messaging aracılığıyla.
 
 ## Haklarınız
 

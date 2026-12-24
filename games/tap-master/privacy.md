@@ -13,6 +13,7 @@ what information the game handles on Android and iOS, phones and tablets. If you
 - There are no accounts and no login. I do not ask for your name, email, phone number, contacts or location.
 - Your scores and settings are saved **only on your device**. I never receive them.
 - The game shows ads from **Google AdMob**, which may collect some device and usage data - see "Advertising" below.
+- Notifications are **off until you turn them on**. Google then handles their delivery - see "Notifications" below.
 
 ## Information stored on your device
 
@@ -25,6 +26,19 @@ in your device settings.
 If you scan a friend's match code, the game uses the camera to read the QR code. The picture is read on your device in real
 time; it is never saved or sent. A match code holds only the match itself (its words, language, difficulty and start time),
 nothing about you.
+
+## Notifications (Google Firebase Cloud Messaging)
+
+Notifications are off until you say yes in the game. If you turn them on:
+- the game shows news I send, for example that a new game mode has arrived, through Google's Firebase
+  Cloud Messaging. To deliver it, Google gives this copy of the game an identifier (a Firebase installation ID and a push
+  token), notes which news it follows (Turkish or English), and processes your IP address and basic device information. I
+  can't see who receives a message.
+- the game reminds you to play after 3 and after 7 days without playing. These two reminders come from your own phone;
+  nothing is sent anywhere for them.
+
+You can turn notifications off at any time in Settings > Notifications. The game then deletes the identifier and the push
+token. How Firebase handles data: https://firebase.google.com/support/privacy .
 
 ## Advertising (Google AdMob)
 
@@ -57,7 +71,8 @@ https://policies.google.com/privacy .
 - No accounts, no sign-in, no cloud saves, no in-app purchases.
 - No analytics or crash reporting of my own.
 - No access to your contacts, microphone or precise location.
-- I do not sell, rent or trade personal data. The only third party that receives data is Google, through the AdMob SDK.
+- I do not sell, rent or trade personal data. The only third party that receives data is Google: through the
+  AdMob SDK and, if you turn notifications on, Firebase Cloud Messaging.
 
 ## Your rights
 
@@ -87,6 +102,7 @@ Android ve iOS telefon ve tabletlerde hangi bilgileri işlediğini açıklar. So
 - Skorlarınız ve ayarlarınız **yalnızca cihazınızda** saklanır. Bana hiçbir zaman ulaşmaz.
 - Oyun **Google AdMob** reklamları gösterir; AdMob bazı cihaz ve kullanım verilerini toplayabilir - aşağıdaki "Reklamlar"
   bölümüne bakın.
+- Bildirimler **siz açana kadar kapalıdır**. Açarsanız iletimlerini Google sağlar - aşağıdaki "Bildirimler" bölümüne bakın.
 
 ## Cihazınızda saklanan bilgiler
 
@@ -99,6 +115,19 @@ temizleyin.
 Bir arkadaşınızın maç kodunu taratırsanız oyun, QR kodu okumak için kamerayı kullanır. Görüntü cihazınızda anlık olarak
 okunur; kaydedilmez ve gönderilmez. Maç kodunda yalnızca maçın kendisi (kelimeleri, dili, zorluğu ve başlangıç saati)
 bulunur, sizinle ilgili bir şey bulunmaz.
+
+## Bildirimler (Google Firebase Cloud Messaging)
+
+Bildirimler, oyunda evet diyene kadar kapalıdır. Açarsanız:
+- oyun, gönderdiğim haberleri (örneğin yeni bir oyun modunun geldiğini) Google'ın Firebase Cloud Messaging
+  hizmetiyle gösterir. Google bunun için oyunun bu kopyasına bir kimlik (Firebase kurulum kimliği ve bildirim anahtarı)
+  verir, hangi haberleri (Türkçe veya İngilizce) aldığını not eder, IP adresinizi ve temel cihaz bilgilerini işler. Bir
+  bildirimi kimlerin aldığını göremem.
+- oyun, 3 ve 7 gün oynamadığınızda oynamayı hatırlatır. Bu iki hatırlatma kendi telefonunuzdan gelir; bunlar için hiçbir
+  yere bir şey gönderilmez.
+
+Bildirimleri istediğiniz zaman Ayarlar > Bildirimler bölümünden kapatabilirsiniz. Oyun o zaman kimliği ve bildirim
+anahtarını siler. Firebase'in verileri nasıl işlediği: https://firebase.google.com/support/privacy .
 
 ## Reklamlar (Google AdMob)
 
@@ -130,7 +159,8 @@ https://policies.google.com/privacy .
 - Hesap, giriş, bulut kaydı ve uygulama içi satın alma yoktur.
 - Kendime ait bir analiz veya hata raporlama sistemi kullanmam.
 - Kişilerinize, mikrofonunuza ya da kesin konumunuza erişilmez.
-- Kişisel verileri satmam, kiralamam ya da takas etmem. Veri alan tek üçüncü taraf, AdMob SDK'sı aracılığıyla Google'dır.
+- Kişisel verileri satmam, kiralamam ya da takas etmem. Veri alan tek üçüncü taraf Google'dır: AdMob SDK'sı ve
+  bildirimleri açarsanız Firebase Cloud Messaging aracılığıyla.
 
 ## Haklarınız
 
