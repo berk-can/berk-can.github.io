@@ -6,6 +6,7 @@ title: TAP Master
 A typing game: tap the letters of each word on the game's own keyboard, in 11 languages, before the time runs out.
 
 - [Privacy Policy](privacy)
+- [Delete your account](delete-account)
 - Support: berkcanmakegame@gmail.com
 
 ## Help
@@ -23,6 +24,7 @@ A code works only until its match starts, and both phones need the same version 
 Kelimelerin harflerine oyunun kendi klavyesinde, süre dolmadan dokunduğun bir yazma oyunu. 11 dilde.
 
 - [Gizlilik Politikası](privacy)
+- [Hesabını sil](delete-account)
 - Destek: berkcanmakegame@gmail.com
 
 **Klavye çok yukarıda ya da aşağıda**

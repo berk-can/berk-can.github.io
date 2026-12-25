@@ -3,23 +3,44 @@ title: TAP Master - Privacy Policy
 ---
 # TAP Master - Privacy Policy
 
-**Effective date:** 24 December 2026
+**Effective date:** 25 December 2026
 
 TAP Master ("the game") is made by Can Make Game, an independent developer based in Türkiye ("I", "me"). This policy explains
 what information the game handles on Android and iOS, phones and tablets. If you have a question, write to berkcanmakegame@gmail.com.
 
 ## The short version
 
-- There are no accounts and no login. I do not ask for your name, email, phone number, contacts or location.
-- Your scores and settings are saved **only on your device**. I never receive them.
+- You can play **without an account**. If you want your score on the leaderboard, you sign in with Apple or Google - see
+  "Leaderboard and signing in" below.
+- Without signing in, your scores and settings are saved **only on your device**. I never receive them.
+- I do not ask for your phone number, contacts or location.
 - The game shows ads from **Google AdMob**, which may collect some device and usage data - see "Advertising" below.
 - Notifications are **off until you turn them on**. Google then handles their delivery - see "Notifications" below.
 
 ## Information stored on your device
 
 The game saves your best scores, settings (language, theme, sound, vibration, keyboard sizes), what you have unlocked and how
-many runs are left until the next ad. This never leaves your device. **Deleting it:** uninstall the game, or clear its data
-in your device settings.
+many runs are left until the next ad. This stays on your device; only if you sign in, your best score also goes to the
+leaderboard (next section). **Deleting it:** uninstall the game, or clear its data in your device settings.
+
+## Leaderboard and signing in (Google Firebase)
+
+Signing in is optional. If you do, I store in Google's Firebase service:
+- an account number, the sign-in service you used and, with Google, your email address. From Apple I ask for neither your
+  name nor your email;
+- for each leaderboard, your best score, its language, its date, and a made-up player name such as "Swift Falcon 48", which
+  the game puts together from its own word lists.
+
+Firebase also keeps your IP address for a few weeks to prevent abuse. Signing in itself happens with Apple or Google, under
+their own privacy policies.
+
+**Everyone can see** the player name, the score and its language. Your real name and email are never shown.
+
+The leaderboard is stored in the European Union; Google may process sign-in data in other countries too. I keep all this
+until you delete your account.
+
+**Deleting it:** in the game, Settings > your player name > Delete account. This removes your account and your scores at once.
+You can also write to berkcanmakegame@gmail.com. More: [Delete your account](delete-account).
 
 ## Camera
 
@@ -68,17 +89,19 @@ https://policies.google.com/privacy .
 
 ## What I do not do
 
-- No accounts, no sign-in, no cloud saves, no in-app purchases.
+- No account needed to play, no cloud saves, no in-app purchases.
 - No analytics or crash reporting of my own.
 - No access to your contacts, microphone or precise location.
-- I do not sell, rent or trade personal data. The only third party that receives data is Google: through the
-  AdMob SDK and, if you turn notifications on, Firebase Cloud Messaging.
+- I do not sell, rent or trade personal data. The only third party that receives data from the game is Google: through the
+  AdMob SDK, if you turn notifications on, Firebase Cloud Messaging and, if you sign in, Firebase Authentication and
+  Firestore. If you sign in with Apple, Apple handles that sign-in.
 
 ## Your rights
 
 Depending on where you live (for example under the GDPR, UK GDPR, KVKK in Türkiye, or US state laws), you may have rights to
-access, correct, delete or object to the processing of your data. As I hold no personal data about you, these requests are
-best made to Google for ad data (https://policies.google.com/privacy). I am glad to help: write to berkcanmakegame@gmail.com. If you are a
+access, correct, delete or object to the processing of your data. If you never signed in, I hold no personal data about you.
+If you did, you can delete it in the game yourself, or write to me. For ad data, requests are best made to Google
+(https://policies.google.com/privacy). I am glad to help: write to berkcanmakegame@gmail.com. If you are a
 parent and have a concern about your child's data, write to the same address.
 
 ## Changes and contact
@@ -91,15 +114,17 @@ Can Make Game - berkcanmakegame@gmail.com
 
 # TAP Master - Gizlilik Politikası
 
-**Yürürlük tarihi:** 24 Aralık 2026
+**Yürürlük tarihi:** 25 Aralık 2026
 
 TAP Master ("oyun"), Türkiye merkezli bağımsız geliştirici Can Make Game ("ben") tarafından yapılmıştır. Bu politika, oyunun
 Android ve iOS telefon ve tabletlerde hangi bilgileri işlediğini açıklar. Sorularınız için: berkcanmakegame@gmail.com.
 
 ## Kısaca
 
-- Hesap ve giriş yoktur. Adınızı, e-postanızı, telefon numaranızı, kişilerinizi ya da konumunuzu istemem.
-- Skorlarınız ve ayarlarınız **yalnızca cihazınızda** saklanır. Bana hiçbir zaman ulaşmaz.
+- Oyunu **hesap açmadan** oynayabilirsiniz. Skorunuzun sıralamada görünmesini isterseniz Apple veya Google ile giriş
+  yaparsınız - aşağıdaki "Sıralama ve giriş" bölümüne bakın.
+- Giriş yapmazsanız skorlarınız ve ayarlarınız **yalnızca cihazınızda** saklanır. Bana hiçbir zaman ulaşmaz.
+- Telefon numaranızı, kişilerinizi ya da konumunuzu istemem.
 - Oyun **Google AdMob** reklamları gösterir; AdMob bazı cihaz ve kullanım verilerini toplayabilir - aşağıdaki "Reklamlar"
   bölümüne bakın.
 - Bildirimler **siz açana kadar kapalıdır**. Açarsanız iletimlerini Google sağlar - aşağıdaki "Bildirimler" bölümüne bakın.
@@ -107,8 +132,27 @@ Android ve iOS telefon ve tabletlerde hangi bilgileri işlediğini açıklar. So
 ## Cihazınızda saklanan bilgiler
 
 Oyun en iyi skorlarınızı, ayarlarınızı (dil, tema, ses, titreşim, klavye boyutları), açtıklarınızı ve bir sonraki reklama
-kalan oyun sayısını saklar. Bunlar cihazınızdan çıkmaz. **Silmek için:** oyunu kaldırın ya da cihaz ayarlarından verilerini
-temizleyin.
+kalan oyun sayısını saklar. Bunlar cihazınızda kalır; yalnızca giriş yaparsanız en iyi skorunuz sıralamaya da gider
+(sonraki bölüm). **Silmek için:** oyunu kaldırın ya da cihaz ayarlarından verilerini temizleyin.
+
+## Sıralama ve giriş (Google Firebase)
+
+Giriş yapmak isteğe bağlıdır. Giriş yaparsanız Google'ın Firebase hizmetinde şunları saklarım:
+- bir hesap numarası, kullandığınız giriş hizmeti ve Google ile girişte e-posta adresiniz. Apple'dan adınızı da e-postanızı
+  da istemem;
+- her sıralama için en iyi skorunuz, dili, tarihi ve "Swift Falcon 48" gibi, oyunun kendi kelime listelerinden oluşturduğu
+  uydurma bir oyuncu adı.
+
+Firebase ayrıca kötüye kullanımı önlemek için IP adresinizi birkaç hafta saklar. Girişin kendisi, Apple veya Google'da,
+onların gizlilik politikalarına göre gerçekleşir.
+
+Oyuncu adını, skoru ve dilini **herkes görebilir**. Gerçek adınız ve e-postanız hiçbir zaman gösterilmez.
+
+Sıralama Avrupa Birliği'nde saklanır; Google giriş verilerini başka ülkelerde de işleyebilir. Bunların hepsini siz hesabınızı
+silene kadar saklarım.
+
+**Silmek için:** oyunda Ayarlar > oyuncu adınız > Hesabı sil. Hesabınız ve skorlarınız hemen silinir. berkcanmakegame@gmail.com
+adresine de yazabilirsiniz. Ayrıntılar: [Hesabını sil](delete-account).
 
 ## Kamera
 
@@ -156,17 +200,19 @@ https://policies.google.com/privacy .
 
 ## Yapmadıklarım
 
-- Hesap, giriş, bulut kaydı ve uygulama içi satın alma yoktur.
+- Oynamak için hesap gerekmez; bulut kaydı ve uygulama içi satın alma yoktur.
 - Kendime ait bir analiz veya hata raporlama sistemi kullanmam.
 - Kişilerinize, mikrofonunuza ya da kesin konumunuza erişilmez.
-- Kişisel verileri satmam, kiralamam ya da takas etmem. Veri alan tek üçüncü taraf Google'dır: AdMob SDK'sı ve
-  bildirimleri açarsanız Firebase Cloud Messaging aracılığıyla.
+- Kişisel verileri satmam, kiralamam ya da takas etmem. Oyundan veri alan tek üçüncü taraf Google'dır: AdMob SDK'sı,
+  bildirimleri açarsanız Firebase Cloud Messaging ve giriş yaparsanız Firebase Authentication ile Firestore aracılığıyla.
+  Apple ile giriş yaparsanız o girişi Apple yürütür.
 
 ## Haklarınız
 
 Yaşadığınız yere göre (örneğin KVKK, GDPR, UK GDPR veya ABD eyalet yasaları kapsamında) verilerinize erişme, düzeltme, silme
-veya işlenmesine itiraz etme haklarınız olabilir. Hakkınızda kişisel veri tutmadığım için reklam verileriyle ilgili talepler
-en iyi Google'a iletilir (https://policies.google.com/privacy). Yardımcı olmaktan memnuniyet duyarım: berkcanmakegame@gmail.com. Çocuğunuzun
+veya işlenmesine itiraz etme haklarınız olabilir. Hiç giriş yapmadıysanız hakkınızda kişisel veri tutmam. Yaptıysanız
+verilerinizi oyunda kendiniz silebilir ya da bana yazabilirsiniz. Reklam verileriyle ilgili talepler en iyi Google'a iletilir
+(https://policies.google.com/privacy). Yardımcı olmaktan memnuniyet duyarım: berkcanmakegame@gmail.com. Çocuğunuzun
 verileriyle ilgili bir endişeniz varsa aynı adrese yazabilirsiniz.
 
 ## Değişiklikler ve iletişim
